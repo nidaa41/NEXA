@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+voice.mp3
+initializing.mp3
